@@ -1,6 +1,9 @@
 # code by Jeerasak Ananta SE
 # Date 21/10/2025
 
+# update 09/11/2025 : " I don’t think they need to hire me for this code, they need superior engineers"
+
+
 # - all row must not contain the same character (in the same row and between rows)
 # - In each row, from left to right must be sorted by Ascending
 # - Any of row must not have the same character length
